@@ -1,0 +1,5 @@
+*.c
+*.html
+*.pyd
+build/
+__pycache__/
